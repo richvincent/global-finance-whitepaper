@@ -1,4 +1,0 @@
-# --- NOT COMMITTED; copy to .envrc.local and edit locally ---
-# export ANTHROPIC_API_KEY="sk-ant-..."
-# export GOOGLE_AI_API_KEY="AIza..."
-# export OPENAI_API_KEY="sk-..."
